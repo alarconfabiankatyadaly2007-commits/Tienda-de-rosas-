@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rosa Real - Rosas Premium a Domicilio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        h1, h2, h3, .font-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1548610762-7c6abcd94c02?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Header / Navbar -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-serif font-bold text-rose-700 tracking-tighter">Rosa Real</span>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8 text-stone-600 font-medium">
+                        <a href="#productos" class="hover:text-rose-600 transition">Catálogo</a>
+                        <a href="#beneficios" class="hover:text-rose-600 transition">Beneficios</a>
+                        <a href="#testimonios" class="hover:text-rose-600 transition">Opiniones</a>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <a href="https://wa.me/yournumber" class="bg-rose-600 text-white px-5 py-2 rounded-full font-semibold hover:bg-rose-700 transition shadow-lg shadow-rose-200">
+                        <i class="fa-brands fa-whatsapp mr-2"></i> Pedir Ahora
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center hero-gradient pt-16">
+        <div class="text-center px-4 max-w-4xl">
+            <span class="inline-block px-4 py-1 bg-rose-100 text-rose-700 rounded-full text-sm font-semibold mb-6 animate-pulse">
+                🚚 Entrega en menos de 3 horas
+            </span>
+            <h1 class="text-5xl md:text-7xl text-white font-bold mb-6 leading-tight">
+                Dilo con Rosas: <br>
+                <span class="italic font-normal">Frescura que Enamora.</span>
+            </h1>
+            <p class="text-lg md:text-xl text-stone-100 mb-10 max-w-2xl mx-auto font-light">
+                Rosas de exportación cortadas el mismo día. La elegancia y el aroma que esa persona especial merece recibir hoy mismo.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#productos" class="bg-white text-stone-900 px-8 py-4 rounded-full text-lg font-bold hover:bg-stone-100 transition shadow-xl">
+                    Ver Ramos Disponibles
+                </a>
+                <a href="#oferta" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full text-lg font-bold hover:bg-white hover:text-stone-900 transition">
+                    Ver Oferta del Día
+                </a>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 text-white animate-bounce">
+            <i class="fa-solid fa-chevron-down text-2xl"></i>
+        </div>
+    </section>
+
+    <!-- Beneficios Express -->
+    <section id="beneficios" class="py-16 bg-white border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-rose-50 rounded-full flex items-center justify-center text-rose-600 text-xl">
+                    <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold">Envío Express</h4>
+                    <p class="text-sm text-stone-500">Mismo día garantizado</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-rose-50 rounded-full flex items-center justify-center text-rose-600 text-xl">
+                    <i class="fa-solid fa-leaf"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold">Máxima Frescura</h4>
+                    <p class="text-sm text-stone-500">Directo del cultivo</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-rose-50 rounded-full flex items-center justify-center text-rose-600 text-xl">
+                    <i class="fa-solid fa-camera"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold">Foto del Ramo</h4>
+                    <p class="text-sm text-stone-500">Te enviamos evidencia</p>
+                </div>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-12 h-12 bg-rose-50 rounded-full flex items-center justify-center text-rose-600 text-xl">
+                    <i class="fa-solid fa-shield-heart"></i>
+                </div>
+                <div>
+                    <h4 class="font-bold">Pago Seguro</h4>
+                    <p class="text-sm text-stone-500">Protección en tu compra</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section id="productos" class="py-24">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nuestros Ramos Estrella</h2>
+                <p class="text-stone-500">Seleccionados por su belleza y durabilidad.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Producto 1 -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-stone-100">
+                    <div class="relative h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&q=80&w=800" alt="Ramo de rosas rojas clásicas" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 right-4 bg-white/90 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-rose-600 uppercase">Más Vendido</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Pasión Clásica</h3>
+                        <p class="text-stone-500 text-sm mb-6">12 Rosas rojas de tallo largo en papel coreano seda.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-serif font-bold text-stone-900">$45.00</span>
+                            <button class="bg-stone-900 text-white px-6 py-2 rounded-full hover:bg-rose-600 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-stone-100">
+                    <div class="relative h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1533616688419-b7a585564566?auto=format&fit=crop&q=80&w=800" alt="Caja de rosas premium" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                        <div class="absolute top-4 right-4 bg-rose-600 px-3 py-1 rounded-full text-xs font-bold text-white uppercase">Luxury</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Caja Royal Blanca</h3>
+                        <p class="text-stone-500 text-sm mb-6">24 Rosas blancas en caja rígida cilíndrica de lujo.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-serif font-bold text-stone-900">$85.00</span>
+                            <button class="bg-stone-900 text-white px-6 py-2 rounded-full hover:bg-rose-600 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-2xl transition duration-500 border border-stone-100">
+                    <div class="relative h-96 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1594950165535-4309877b090e?auto=format&fit=crop&q=80&w=800" alt="Ramo de rosas mix pastel" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Dulce Encanto</h3>
+                        <p class="text-stone-500 text-sm mb-6">Mix de rosas rosadas y lila con follaje de eucalipto.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-2xl font-serif font-bold text-stone-900">$55.00</span>
+                            <button class="bg-stone-900 text-white px-6 py-2 rounded-full hover:bg-rose-600 transition">Comprar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Oferta con Contador -->
+    <section id="oferta" class="py-20 bg-rose-600 overflow-hidden relative">
+        <div class="max-w-7xl mx-auto px-4 relative z-10">
+            <div class="bg-white rounded-[3rem] p-10 md:p-16 flex flex-col md:flex-row items-center gap-12 shadow-2xl">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl md:text-5xl font-bold text-stone-900 mb-6 leading-tight">
+                        Oferta Relámpago: <br>
+                        <span class="text-rose-600">20% de Descuento</span>
+                    </h2>
+                    <p class="text-stone-600 mb-8 text-lg">
+                        Pide tus rosas en los próximos 15 minutos y obtén un descuento automático + una caja de chocolates de cortesía.
+                    </p>
+                    <div class="flex gap-4 mb-8">
+                        <div class="text-center">
+                            <div class="text-3xl font-serif font-bold p-3 bg-stone-100 rounded-xl w-16">14</div>
+                            <p class="text-xs uppercase mt-2 text-stone-400">Min</p>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-serif font-bold p-3 bg-stone-100 rounded-xl w-16">59</div>
+                            <p class="text-xs uppercase mt-2 text-stone-400">Seg</p>
+                        </div>
+                    </div>
+                    <button class="bg-rose-600 text-white px-10 py-5 rounded-full text-xl font-bold hover:bg-rose-700 transition w-full md:w-auto">
+                        Activar Mi Descuento
+                    </button>
+                </div>
+                <div class="md:w-1/2 relative">
+                    <img src="https://images.unsplash.com/photo-1562691762-6c91ddc7e6b9?auto=format&fit=crop&q=80&w=600" alt="Regalo de rosas y chocolates" class="rounded-3xl shadow-2xl animate-float">
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-xl border border-stone-100">
+                        <p class="text-sm font-bold text-rose-600 italic">"¡Llegaron hermosas!"</p>
+                        <p class="text-xs text-stone-400">— Sofía M.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="py-24 bg-stone-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-16 font-serif italic">Lo que dicen nuestros clientes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    <div class="text-rose-400 mb-4 text-2xl">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6">"Increíble servicio. Las rosas llegaron impecables y el aroma inundó toda la casa. El proceso de compra por WhatsApp fue súper rápido."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-rose-200 rounded-full"></div>
+                        <div>
+                            <p class="font-bold text-sm">Alejandro P.</p>
+                            <p class="text-xs text-stone-400">Hace 2 días</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    <div class="text-rose-400 mb-4 text-2xl">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6">"Pedí a última hora para mi aniversario y cumplieron perfectamente con la entrega. La tarjeta escrita a mano es un detalle precioso."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-rose-200 rounded-full"></div>
+                        <div>
+                            <p class="font-bold text-sm">Mariana L.</p>
+                            <p class="text-xs text-stone-400">Hace 1 semana</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-sm italic">
+                    <div class="text-rose-400 mb-4 text-2xl">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+                    <p class="text-stone-600 mb-6">"La calidad de las rosas es de otro nivel. Llevan una semana en el florero y siguen viéndose como si las acabaran de traer."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-rose-200 rounded-full"></div>
+                        <div>
+                            <p class="font-bold text-sm">Carlos V.</p>
+                            <p class="text-xs text-stone-400">Hace 3 días</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-stone-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <span class="text-3xl font-serif font-bold text-rose-500 tracking-tighter mb-6 block">Rosa Real</span>
+                <p class="text-stone-400 max-w-sm mb-8">
+                    Somos artesanos florales apasionados por crear momentos inolvidables a través de la frescura de las rosas más bellas del mundo.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 bg-stone-800 rounded-full flex items-center justify-center hover:bg-rose-600 transition">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-stone-800 rounded-full flex items-center justify-center hover:bg-rose-600 transition">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 bg-stone-800 rounded-full flex items-center justify-center hover:bg-rose-600 transition">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 uppercase text-sm tracking-widest text-stone-500">Enlaces</h5>
+                <ul class="space-y-4 text-stone-400">
+                    <li><a href="#" class="hover:text-white transition">Cuidado de Rosas</a></li>
+                    <li><a href="#" class="hover:text-white transition">Políticas de Envío</a></li>
+                    <li><a href="#" class="hover:text-white transition">Preguntas Frecuentes</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold mb-6 uppercase text-sm tracking-widest text-stone-500">Contacto</h5>
+                <ul class="space-y-4 text-stone-400">
+                    <li><i class="fa-solid fa-location-dot mr-2 text-rose-500"></i> Av. Floral 123, Ciudad</li>
+                    <li><i class="fa-solid fa-phone mr-2 text-rose-500"></i> +1 234 567 890</li>
+                    <li><i class="fa-solid fa-envelope mr-2 text-rose-500"></i> hola@rosareal.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-20 pt-8 border-t border-stone-800 text-center text-stone-600 text-sm italic">
+            &copy; 2025 Rosa Real - Todos los momentos reservados.
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/yournumber" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition transform hover:scale-110">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
